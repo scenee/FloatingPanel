@@ -98,7 +98,7 @@ A `FloatingPanelCoordinator` implementation handles the following key responsibi
 
 ### Default Implementation
 
-The library provides [`FloatingPanelDefaultCoordinator`](Sources/SwiftUI/FloatingPanelCoordinator.swift) as a standard implementation for basic panel integration.
+The library provides [`FloatingPanelDefaultCoordinator`](../Sources/SwiftUI/FloatingPanelCoordinator.swift) as a standard implementation for basic panel integration.
 
 `FloatingPanelCoordinator` intentionally does not provide default implementations for its required methods. This design choice avoids implicit behavior when handling the `FloatingPanelController`. When implementing a custom coordinator instead of using `FloatingPanelDefaultCoordinator`, users can clearly understand the requirements of the `FloatingPanelCoordinator` protocol and how the `FloatingPanelController` should be managed in their custom implementation.
 
